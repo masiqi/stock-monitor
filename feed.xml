@@ -5,8 +5,15 @@
     <link>https://masiqi.github.io/stock-monitor/</link>
     <description>每日整理持仓股票社区声音，区分事实与观点/情绪，不构成投资建议。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:57:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:54:57 GMT</lastBuildDate>
     <atom:link href="https://masiqi.github.io/stock-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>📈 2026-12-17 每日持仓股票社区声音监控</title>
+      <link>https://masiqi.github.io/stock-monitor/daily/2026-12-17.html</link>
+      <guid isPermaLink="true">https://masiqi.github.io/stock-monitor/daily/2026-12-17.html</guid>
+      <description>异动预警：基于本地预采集证据（最新完整交易日为 **2026-12-16 收盘**，非 2026-12-17 盘中报价），5 只持仓中共 4 只触发预警、1 只未触发：；**[高预警] GOOG / Alphabet**：2026-12-16 收报 $261.96（单日 **+1.17%**），但 10 日累计下跌 **-9.20%**、距 20 日高点 $298.15 回撤 **-12.14%**，触发下跌回撤类高预警。；**[高预警] 00336.HK / 华宝国际**：2026-12-16 收报 HK$3.31（单日 **-2.79%**，振幅 **6.02%**），同时 5 日上涨 **+6.09%**、10 日累计上涨…</description>
+      <pubDate>2026-12-17T08:50:00+08:00</pubDate>
+    </item>
     <item>
       <title>📈 2026-12-16 每日持仓股票社区声音监控</title>
       <link>https://masiqi.github.io/stock-monitor/daily/2026-12-16.html</link>
