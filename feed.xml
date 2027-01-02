@@ -5,8 +5,15 @@
     <link>https://masiqi.github.io/stock-monitor/</link>
     <description>每日整理持仓股票社区声音，区分事实与观点/情绪，不构成投资建议。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:54:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:53:56 GMT</lastBuildDate>
     <atom:link href="https://masiqi.github.io/stock-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>📈 2027-01-02 每日持仓股票社区声音监控</title>
+      <link>https://masiqi.github.io/stock-monitor/daily/2027-01-02.html</link>
+      <guid isPermaLink="true">https://masiqi.github.io/stock-monitor/daily/2027-01-02.html</guid>
+      <description>**异动预警**：基于 2026-12-31（2026 年收官交易日）收盘数据，5 只持仓当日均小幅收跌，但因多只标的叠加触发 5/10/20 日窗口涨幅或回撤阈值，全部触发不同级别预警（1 高、2 中、2 低）：；**[高] 华宝国际（00336.HK，下跌 / 高点深度回撤）**：港股除夕半日市收报 **HK$3.16**（精确值 HK$3.165），单日 **-1.56%**，5 日大跌 **-8.13%**、10 日 -4.38%，虽 20 日仍录得 **+8.02%**，但距 20 日高点 HK$3.55 回撤已扩大至 **-10.85%**，正式突破 10% 高回撤预警线；公司 12 月 30 日、31 日连续实施注销…</description>
+      <pubDate>2027-01-02T08:50:00+08:00</pubDate>
+    </item>
     <item>
       <title>📈 2026-12-31 每日持仓股票社区声音监控</title>
       <link>https://masiqi.github.io/stock-monitor/daily/2026-12-31.html</link>
